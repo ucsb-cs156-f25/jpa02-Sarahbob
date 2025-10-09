@@ -35,8 +35,8 @@ public class Developer {
     
     public static Team getTeam() {
         Team team = new Team("f25-10");
-        team.addMember("Sarah");
-        team.addMember("Joseph");
+        team.addMember("Sarah Hu");
+        team.addMember("Joseph Alexander");
         team.addMember("Saanvi");
         team.addMember("Keigo");
         team.addMember("Kham");
